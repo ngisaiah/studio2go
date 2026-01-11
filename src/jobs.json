@@ -1,0 +1,87 @@
+[
+  {
+    "id": "1",
+    "title": "Professional Mobile Recording Studio",
+    "type": "On-Demand",
+    "description": "Fully equipped mobile recording studio offering high-quality audio recording for music artists, podcasts, and voiceovers. Includes sound-treated booth, professional microphones, and on-site engineer.",
+    "location": "Boston, MA",
+    "salary": "$75/hr",
+    "company": {
+      "name": "NewTek Mobile Audio",
+      "description": "NewTek Mobile Audio provides premium mobile recording solutions for musicians, podcasters, and content creators. We bring studio-quality sound directly to your location.",
+      "contactEmail": "contact@newtekaudio.com",
+      "contactPhone": "555-555-5555"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Podcast & Music Mobile Studio Van",
+    "type": "On-Demand",
+    "location": "Miami, FL",
+    "description": "Climate-controlled mobile studio van designed for podcasts, interviews, and music recording. Perfect for beachside sessions, live events, and on-location recording needs.",
+    "salary": "$65/hr",
+    "company": {
+      "name": "Veneer Sound Co.",
+      "description": "Veneer Sound Co. specializes in mobile audio production, helping creators capture clean, professional sound wherever inspiration strikes.",
+      "contactEmail": "contact@veneersound.com",
+      "contactPhone": "555-555-5555"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Indie Artist Mobile Recording Setup",
+    "type": "On-Demand",
+    "location": "Brooklyn, NY",
+    "description": "Perfect for indie musicians and small bands. Mobile recording setup includes multi-track recording, mixing capabilities, and an experienced audio engineer familiar with hip-hop, rock, and electronic genres.",
+    "salary": "$70/hr",
+    "company": {
+      "name": "Dolor Cloud Studios",
+      "description": "Dolor Cloud Studios delivers flexible mobile recording services tailored to independent artists and creators across New York City.",
+      "contactEmail": "contact@dolorcloudstudios.com",
+      "contactPhone": "555-555-5555"
+    }
+  },
+  {
+    "id": "4",
+    "title": "Compact Mobile Podcast Studio",
+    "type": "Part-Time",
+    "description": "Compact and affordable mobile podcast studio ideal for solo creators and small teams. Includes microphones, mixer, and basic post-production support.",
+    "location": "Pheonix, AZ",
+    "salary": "$50/hr",
+    "company": {
+      "name": "Alpha Elite Audio",
+      "description": "Alpha Elite Audio offers accessible mobile recording solutions for podcasters, educators, and entrepreneurs looking to produce high-quality content on a budget.",
+      "contactEmail": "contact@alphaeliteaudio.com",
+      "contactPhone": "555-555-5555"
+    }
+  },
+  {
+    "id": "5",
+    "title": "Full-Service Mobile Music Studio",
+    "type": "On-Demand",
+    "description": "High-end mobile music studio offering recording, mixing, and basic mastering. Ideal for full band sessions, vocal tracking, and demo production.",
+    "location": "Atlanta, GA",
+    "salary": "$95/hr",
+    "company": {
+      "name": "Browning Mobile Studios",
+      "description": "Browning Mobile Studios brings professional-grade music production directly to artists, rehearsal spaces, and creative venues across the Southeast.",
+      "contactEmail": "contact@browningmobilestudios.com",
+      "contactPhone": "555-555-5555"
+    }
+  },
+  {
+    "id": "6",
+    "title": "Mobile Audio Studio for Music & Podcasts",
+    "type": "On-Demand",
+    "description": "Versatile mobile audio studio suitable for music recording, podcasts, audiobooks, and branded content. Includes premium microphones and experienced sound engineering support.",
+    "location": "Portland, OR",
+    "salary": "$110/hr",
+    "company": {
+      "name": "Port Sound Solutions",
+      "description": "Port Sound Solutions provides reliable mobile recording services for creatives and businesses looking for studio-quality audio without a fixed location.",
+      "contactEmail": "contact@portsoundsolutions.com",
+      "contactPhone": "555-555-5555"
+    }
+  }
+]
+
