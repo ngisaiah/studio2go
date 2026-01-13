@@ -11,7 +11,7 @@ const HomePages = () => {
         {/* Developers and Employers */}
         <HomeCards />
       
-        <JobListings />
+        <JobListings isHome={true} />
 
         <ViewAllJobs />
     </>
