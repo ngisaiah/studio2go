@@ -1,6 +1,8 @@
 import { useState } from "react"
+import { useNavigate } from "react-router-dom";
+import { toast } from "react-toastify";
 
-const AddStudioPage = () => {
+const AddStudioPage = ({ addStudioSubmit }) => {
     const [title, setTitle] = useState('')
     const [type, setType] = useState('Full-Time');
     const [location, setLocation] = useState('');
@@ -11,10 +13,12 @@ const AddStudioPage = () => {
     const [contactEmail, setContactEmail] = useState('');
     const [contactPhone, setContactPhone] = useState('');
 
+    const navigate = useNavigate()
+
     const submitForm = (e) => {
         e.preventDefault()
 
-        const newJob = {
+        const newStudio = {
             title,
             type,
             location,
@@ -28,7 +32,11 @@ const AddStudioPage = () => {
             }
         }
 
-        console.log(newJob)
+        addStudioSubmit(newStudio)
+
+        toast.success('Studio added successfully!')
+
+        return navigate('/studios')
     }
 
     return (
@@ -38,7 +46,7 @@ const AddStudioPage = () => {
             className="bg-white px-6 py-8 mb-4 shadow-md rounded-md border m-4 md:m-0"
             >
             <form onSubmit={submitForm}>
-                <h2 className="text-3xl text-center font-semibold mb-6">Add Job</h2>
+                <h2 className="text-3xl text-center font-semibold mb-6">Add Studio</h2>
 
                 <div className="mb-4">
                 <label htmlFor="type" className="block text-gray-700 font-bold mb-2"
