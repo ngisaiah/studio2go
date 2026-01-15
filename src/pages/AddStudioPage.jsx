@@ -4,7 +4,7 @@ import { toast } from "react-toastify";
 
 const AddStudioPage = ({ addStudioSubmit }) => {
     const [title, setTitle] = useState('')
-    const [type, setType] = useState('Full-Time');
+    const [type, setType] = useState('Mobile');
     const [location, setLocation] = useState('');
     const [description, setDescription] = useState('');
     const [salary, setSalary] = useState('Under $50K');
@@ -50,7 +50,7 @@ const AddStudioPage = ({ addStudioSubmit }) => {
 
                 <div className="mb-4">
                 <label htmlFor="type" className="block text-gray-700 font-bold mb-2"
-                    >Job Type</label
+                    >Studio Type</label
                 >
                 <select
                     id="type"
@@ -60,23 +60,22 @@ const AddStudioPage = ({ addStudioSubmit }) => {
                     value={type}
                     onChange={(e)=> setType(e.target.value)}
                 >
-                    <option value="Full-Time">Full-Time</option>
-                    <option value="Part-Time">Part-Time</option>
+                    <option value="Full-Time">Mobile</option>
+                    <option value="Part-Time">In-Home</option>
                     <option value="Remote">Remote</option>
-                    <option value="Internship">Internship</option>
                 </select>
                 </div>
 
                 <div className="mb-4">
                 <label className="block text-gray-700 font-bold mb-2"
-                    >Job Listing Name</label
+                    >Studio Listing Name</label
                 >
                 <input
                     type="text"
                     id="title"
                     name="title"
                     className="border rounded w-full py-2 px-3 mb-2"
-                    placeholder="eg. Beautiful Apartment In Miami"
+                    placeholder="eg. Professional Sound Engineer in Miami"
                     required
                     value={title}
                     onChange={(e)=> setTitle(e.target.value)}
@@ -93,7 +92,7 @@ const AddStudioPage = ({ addStudioSubmit }) => {
                     name="description"
                     className="border rounded w-full py-2 px-3"
                     rows="4"
-                    placeholder="Add any job duties, expectations, requirements, etc"
+                    placeholder="Who you are, experience, work-flow, etc"
                     value={description}
                     onChange={(e)=> setDescription(e.target.value)}
                 ></textarea>
@@ -134,7 +133,7 @@ const AddStudioPage = ({ addStudioSubmit }) => {
                     id='location'
                     name='location'
                     className='border rounded w-full py-2 px-3 mb-2'
-                    placeholder='Company Location'
+                    placeholder='eg. Miami, FL'
                     required
                     value={location}
                     onChange={(e)=> setLocation(e.target.value)}           
@@ -169,7 +168,7 @@ const AddStudioPage = ({ addStudioSubmit }) => {
                     name="company_description"
                     className="border rounded w-full py-2 px-3"
                     rows="4"
-                    placeholder="What does your company do?"
+                    placeholder="What services do you offer?"
                     value={companyDescription}
                     onChange={(e)=> setCompanyDescription(e.target.value)}
                 ></textarea>
@@ -214,7 +213,7 @@ const AddStudioPage = ({ addStudioSubmit }) => {
                     className="bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-4 rounded-full w-full focus:outline-none focus:shadow-outline"
                     type="submit"
                 >
-                    Add Job
+                    Add Studio
                 </button>
                 </div>
             </form>

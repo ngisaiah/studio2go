@@ -3,9 +3,9 @@
     {
       "id": "1",
       "title": "Professional Mobile Recording Studio",
-      "type": "On-Demand",
-      "description": "Fully equipped mobile recording studio offering high-quality audio recording for music artists, podcasts, and voiceovers. Includes sound-treated booth, professional microphones, and on-site engineer.",
+      "type": "Mobile",
       "location": "Boston, MA",
+      "description": "Fully equipped mobile recording studio offering high-quality audio recording for music artists, podcasts, and voiceovers. Includes sound-treated booth, professional microphones, and on-site engineer.",
       "salary": "$75/hr",
       "company": {
         "name": "NewTek Mobile Audio",
@@ -17,7 +17,7 @@
     {
       "id": "2",
       "title": "Podcast & Music Mobile Studio Van",
-      "type": "On-Demand",
+      "type": "Mobile",
       "location": "Miami, FL",
       "description": "Climate-controlled mobile studio van designed for podcasts, interviews, and music recording. Perfect for beachside sessions, live events, and on-location recording needs.",
       "salary": "$65/hr",
@@ -31,7 +31,7 @@
     {
       "id": "3",
       "title": "Indie Artist Mobile Recording Setup",
-      "type": "On-Demand",
+      "type": "Mobile",
       "location": "Brooklyn, NY",
       "description": "Perfect for indie musicians and small bands. Mobile recording setup includes multi-track recording, mixing capabilities, and an experienced audio engineer familiar with hip-hop, rock, and electronic genres.",
       "salary": "$70/hr",
@@ -45,9 +45,9 @@
     {
       "id": "4",
       "title": "Compact Mobile Podcast Studio",
-      "type": "Part-Time",
-      "description": "Compact and affordable mobile podcast studio ideal for solo creators and small teams. Includes microphones, mixer, and basic post-production support.",
+      "type": "Mobile",
       "location": "Pheonix, AZ",
+      "description": "Compact and affordable mobile podcast studio ideal for solo creators and small teams. Includes microphones, mixer, and basic post-production support.",
       "salary": "$50/hr",
       "company": {
         "name": "Alpha Elite Audio",
@@ -59,8 +59,8 @@
     {
       "id": "5",
       "title": "Full-Service Mobile Music Studio",
-      "type": "On-Demand",
-      "description": "High-end mobile music studio offering recording, mixing, and basic mastering. Ideal for full band sessions, vocal tracking, and demo production.",
+      "type": "Remote",
+      "description": "High-end remote music studio offering recording, mixing, and basic mastering. Ideal for full band sessions, vocal tracking, and demo production.",
       "location": "Atlanta, GA",
       "salary": "$95/hr",
       "company": {
@@ -73,8 +73,8 @@
     {
       "id": "6",
       "title": "Mobile Audio Studio for Music & Podcasts",
-      "type": "On-Demand",
-      "description": "Versatile mobile audio studio suitable for music recording, podcasts, audiobooks, and branded content. Includes premium microphones and experienced sound engineering support.",
+      "type": "In-Home",
+      "description": "Versatile in-home audio studio suitable for music recording, podcasts, audiobooks, and branded content. Includes premium microphones and experienced sound engineering support.",
       "location": "Portland, OR",
       "salary": "$110/hr",
       "company": {

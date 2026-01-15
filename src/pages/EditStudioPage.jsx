@@ -65,10 +65,9 @@ const EditStudioPage = ({ updateStudioSubmit }) => {
                     value={type}
                     onChange={(e)=> setType(e.target.value)}
                 >
-                    <option value="Full-Time">Full-Time</option>
-                    <option value="Part-Time">Part-Time</option>
+                    <option value="Full-Time">Mobile</option>
+                    <option value="Part-Time">In-Home</option>
                     <option value="Remote">Remote</option>
-                    <option value="Internship">Internship</option>
                 </select>
                 </div>
 

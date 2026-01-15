@@ -51,7 +51,7 @@ const StudioPage = ({ deleteStudio }) => {
                     to="/studios"
                     className="text-indigo-500 hover:text-indigo-600 flex items-center"
                     >
-                    <FaArrowLeft className="mr-2" />Back to Job Listings
+                    <FaArrowLeft className="mr-2" />Back to Studio Listings
                     </Link>
                 </div>
                 </section>
@@ -77,7 +77,7 @@ const StudioPage = ({ deleteStudio }) => {
 
                         <div className="bg-white p-6 rounded-lg shadow-md mt-6">
                         <h3 className="text-indigo-800 text-lg font-bold mb-6">
-                            Job Description
+                            Studio Description
                         </h3>
 
                         <p className="mb-4">
@@ -86,7 +86,7 @@ const StudioPage = ({ deleteStudio }) => {
 
                         <h3 className="text-indigo-800 text-lg font-bold mb-2">Salary</h3>
 
-                        <p className="mb-4">{job.salary} / Year</p>
+                        <p className="mb-4">{job.salary}</p>
                         </div>
                     </main>
 
